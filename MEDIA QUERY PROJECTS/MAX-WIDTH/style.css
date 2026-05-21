@@ -1,0 +1,177 @@
+*
+{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.navbar
+{
+    width:100%;
+    height: auto;
+    background-color: #FCF3EC;
+    border-bottom: 1px solid brown;
+    position: sticky;
+    top: 0%;
+    z-index: 999;
+}
+.navcontent
+{
+    width: 80%;
+    height: 75px;
+    margin: auto;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navcontent .logo
+{
+    width: 10%;
+    height: 80px;
+    /* background-color: blueviolet; */
+}
+.logo img
+{
+    width: 100%;
+    height: 75px;
+}
+.navcontent .menu
+{
+    width: 50%;
+    justify-content: space-evenly;
+    /* background-color: red; */
+}
+.menu ul
+{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.menu ul li a
+{
+    text-decoration: none;
+    color: brown;
+    /* text-align: center; */
+}
+
+.menu ul li a:hover
+{
+    border-bottom: 1px solid brown;
+    font-weight: bold;
+}
+
+.login
+{
+    width: 15%;
+    height: 25px;
+    text-align: center;
+    /* background-color: yellow; */
+    /* align-items: center; */
+}
+.login a
+{
+    font-size: 20px;
+    /* position: relative; */
+    /* top: 24px; */
+    /* left: 30px; */
+   color: brown;
+   font-weight: bold;
+   /* background-color: green; */
+}
+.login i
+{
+    /* font-size: larger; */
+    /* padding: 10px; */
+}
+.login a:hover
+{
+    text-decoration: none;
+    color: rgb(226, 89, 89);
+}
+
+.banner
+{
+    width: 100%;
+    height: 500px;
+    /* background-color: #FCF3EC; */
+    margin: auto;
+    
+}
+.banner img
+{
+    width: 100%;
+    height: 500px;
+}
+
+.foodmenu
+{
+    width: 80%;
+    height: 400px;
+    /* background-color: aqua; */
+    display: flex;
+    margin: auto;
+    margin-top: 50px;
+    justify-content: space-between;
+}
+
+.foodbox
+{
+    width: 24%;
+    height: 300px;
+    /* background-color: red; */
+}
+.foodbox:hover
+{
+    border: 1px solid brown ;
+}
+.foodbox img
+{
+    width: 100%;
+    height: 100%;
+}
+
+.footer
+{
+    width: 100%;
+    height: 150px;
+    background-color:#FCF3EC;
+    border-top: 1px solid brown;
+}
+.footercontent
+{
+    width: 80%;
+    height: 110px;
+    margin: auto;
+    /* background-color: blueviolet; */
+    display: flex;
+    justify-content: space-around;
+}
+.footerlogo
+{
+    width: 15%;
+    height: 110px;
+}
+.footerlogo img
+{
+    width: 100%;
+    height: 150px;
+}
+.contact
+{
+    width: 30%;
+    height: 110px;
+    /* background-color: aqua; */
+    text-align: center;
+    color: brown;
+}
+.contact h3
+{
+    padding: 10px ;
+}
+
+.contact p
+{
+    padding: 5px ;
+}

@@ -1,0 +1,260 @@
+/* mobile */
+
+  *
+        {
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+
+
+@media (min-width:0px)
+{
+.navcontent
+{
+    width: 80%;
+    height: 200px;
+    margin: auto;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+    .navcontent .logo
+{
+    width: 20%;
+    height: 80px;
+    /* background-color: blueviolet; */
+}
+ 
+    .menu ul
+{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: space-between; */
+}
+.login
+{
+    width: 25%;
+    height: 25px;
+    text-align: center;
+    /* background-color: aqua; */
+}
+  .foodmenu
+{
+    width: 80%;
+    height: 1400px;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    /* margin: 30px; */
+    justify-content: space-evenly;
+}
+.foodbox
+{
+    width: 100%;
+    height: 300px;
+    /* background-color: red; */
+}
+.footer
+{
+    width: 100%;
+    height: 500px;
+    background-color:#FCF3EC;
+    border-top: 1px solid brown;
+}
+  .footercontent
+{
+    width: 80%;
+    height: 500px;
+    margin: auto;
+    /* background-color: blueviolet; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: space-around; */
+} 
+.footerlogo
+{
+    width: 40%;
+    height: 150px;
+   
+    /* background-color: aqua; */
+}
+.contact
+{
+    width: 40%;
+    height: 255px;
+    /* background-color: aqua; */
+    /* text-align: left; */
+    color: brown;   
+}
+}
+
+/* laptop */
+@media(min-width:480px)
+{
+  .navcontent
+{
+    width: 80%;
+    height: 150px;
+    /* margin: auto; */
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+    .navcontent .logo
+{
+    width: 20%;
+    height: 80px;
+    /* background-color: blueviolet; */
+}
+  .menu ul
+{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: small;
+    /* justify-content: space-between; */
+}
+.banner
+{
+    width: 100%;
+    height: 500px;
+    /* background-color: #FCF3EC; */
+    margin: auto;
+    
+}
+.foodmenu
+{
+    width: 80%;
+    height: 700px;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* margin: auto; */
+    /* margin: 30px; */
+    justify-content: space-evenly;
+    align-content: space-evenly;
+}
+.foodbox
+{
+    width: 48%;
+    height: 300px;
+    /* background-color: red; */
+}
+  .footer
+{
+    width: 100%;
+    height: 300px;
+    background-color:#FCF3EC;
+    border-top: 1px solid brown;
+}
+  .footercontent
+{
+    width: 80%;
+    height: 300px;
+    margin: auto;
+    /* background-color: blueviolet; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* justify-content: space-around; */
+} 
+/* .footerlogo
+{
+    width: 40%;
+    height: 50px;
+   
+    background-color: aqua;
+} */
+}
+
+/* computer */
+@media(min-width:1000px)
+{
+    .navcontent .logo
+{
+    width: 20%;
+    height: 150px;
+    background-color: blueviolet;
+}
+.logo img
+{
+    width: 100%;
+    height: 150px;
+}
+ .menu ul
+{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: medium;
+    justify-content: space-evenly;
+}
+    .foodmenu
+{
+    width: 80%;
+    height: 500px;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+    /* margin: auto; */
+    /* margin: 30px; */
+    justify-content: space-evenly;
+    align-content: space-evenly;
+}
+.foodbox
+{
+    width: 24%;
+    height: 300px;
+    /* background-color: red; */
+}
+.footer
+{
+    width: 100%;
+    height: 200px;
+    background-color:#FCF3EC;
+    border-top: 1px solid brown;
+}
+ .footercontent
+{
+    width: 80%;
+    height: 200px;
+    margin: auto;
+    /* background-color: blueviolet; */
+    display: flex;
+    flex-direction: row;
+    /* align-items: center; */
+    justify-content: space-around;
+} 
+  .footerlogo
+  {
+    width: 25%;
+    height:200px ;
+  }
+  .footerlogo img
+{
+    width: 100%;
+    height: 200px;
+}
+.contact
+{
+    width: 40%;
+    height: 200px;
+    /* background-color: aqua; */
+    /* text-align: left; */
+    justify-content: space-between;
+    color: brown;   
+}
+}
