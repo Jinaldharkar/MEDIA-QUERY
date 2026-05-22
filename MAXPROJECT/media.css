@@ -1,0 +1,41 @@
+*
+{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+/* mobile */
+
+@media (max-width:480px)
+{
+    .banner
+    {
+        height: 400px;
+        background-color: aliceblue;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .banner-left
+    {
+        width: 100%;
+        margin: auto;
+        margin-top: -5px;
+        height: 100px;
+    }
+    .bannermenu
+    {
+        height: 20px;
+    }
+
+    .banner-right
+{
+    width: 100%;
+    height: 200px;
+    margin: auto;
+    margin-bottom: -10px;
+}
+
+
+}
