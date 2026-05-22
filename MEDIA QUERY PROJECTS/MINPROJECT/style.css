@@ -1,0 +1,50 @@
+*
+{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.navbar
+{
+    width: 100%;
+    height: 100px;
+    background-color: purple;
+}
+.banner
+{
+    width: 100%;
+    height: 500px;
+    margin-top: 10px;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+}
+.banner-left
+{
+    width: 30%;
+    height: 300px;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    /* align-content: space-between; */
+    justify-content: space-between;
+}
+.bannermenu
+{
+    width: 100%;
+    height: 50px;
+    background-color: skyblue;
+}
+.banner-right
+{
+    width: 20%;
+    height: 500px;
+    background-color: skyblue;
+}
+.footer
+{
+    width: 100%;
+    height: 100px;
+    background-color: darkblue;
+    margin-top: 20px;
+}

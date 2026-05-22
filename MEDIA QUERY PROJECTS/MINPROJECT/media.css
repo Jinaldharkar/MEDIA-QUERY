@@ -1,0 +1,63 @@
+*
+{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+/* mobile */
+@media (min-width:0px)
+{
+    .banner
+    {
+        width: 90%;
+        height: 400px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        margin: auto;
+    }
+    .banner-left
+    {
+       width: 100%;
+       height: 100px;
+       margin-top: 10px;
+    }
+    .bannermenu
+    {
+        height: 20px;
+    }
+.banner-right
+{
+    width: 100%;
+    height: 200px;
+}
+}
+
+/* computer */
+@media (min-width:480px)
+{
+    .banner
+    {
+        width: 90%;
+        height: 500px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin: auto;
+    }
+    .banner-left
+    {
+        width: 40%;
+        height: 250px;
+    }
+    .bannermenu
+    {
+        height: 50px;
+    }
+    .banner-right
+    {
+        width: 20%;
+        height: 500px;
+        margin-top: 10px;
+    }
+}
